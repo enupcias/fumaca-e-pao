@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fumaça & Pão — hamburgueria de chapa</title>
+<meta name="description" content="Hamburgueria artesanal: blend moído na hora, pão assado todo dia, chapa bem quente. Cardápio, como montamos e onde nos achar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--carvao:#1b120d;--carvao2:#2a1c14;--creme:#f7ead3;--creme2:#efd9b4;--ketchup:#c8321e;--ketchup-txt:#a82716;--mostarda:#f0b429;--tinta:#2a1a10;--r:14px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.6 Figtree,system-ui,sans-serif;background:var(--carvao);color:var(--creme)}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+header.top{position:sticky;top:0;z-index:5;background:rgba(27,18,13,.94);border-bottom:1px solid #ffffff1a}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0}
+.logo{font:800 1.3rem 'Bricolage Grotesque',serif;text-decoration:none}
+.logo b{color:var(--mostarda)}
+nav a{margin-left:1.2rem;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--mostarda)}
+@media(max-width:560px){nav a:not(.cta-mini){display:none}}
+.cta-mini{background:var(--mostarda);color:var(--tinta);padding:.45rem .9rem;border-radius:99px;font-weight:700}
+.cta-mini:hover{color:var(--tinta)!important;background:#ffd36b}
+/* hero */
+.hero{padding:clamp(2.5rem,7vw,6rem) 0 clamp(3rem,7vw,5rem);overflow:hidden}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.1fr .9fr}}
+.hero h1{font-size:clamp(2.8rem,9vw,6rem)}
+.hero h1 em{font-style:normal;color:var(--mostarda)}
+.hero p{max-width:34rem;margin:1.2rem 0 1.8rem;color:#ecdcc0;font-size:1.15rem}
+.btn{display:inline-block;background:var(--ketchup);color:#fff5e1;padding:.95rem 1.7rem;border-radius:99px;font-weight:700;text-decoration:none;transition:transform .18s ease-out,background .18s}
+.btn:hover{background:#dd3b24}.btn:active{transform:scale(.97)}
+.btn.sec{background:transparent;border:2px solid var(--creme);margin-left:.6rem}
+.btn.sec:hover{background:#ffffff1a}
+.hero svg{width:100%;max-width:440px;justify-self:center;filter:drop-shadow(0 24px 30px #0008)}
+.selo{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:2rem;font-size:.9rem;color:#d9c7a6}
+.selo span::before{content:"✦ ";color:var(--mostarda)}
+/* faixa */
+.faixa{background:var(--mostarda);color:var(--tinta);font:800 1.1rem 'Bricolage Grotesque';padding:.7rem 0;white-space:nowrap;overflow:hidden}
+.faixa div{display:inline-block;padding-left:100%;animation:corre 28s linear infinite}
+@keyframes corre{to{transform:translateX(-100%)}}
+/* claro */
+.claro{background:var(--creme);color:var(--tinta)}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+h2{font-size:clamp(2.2rem,6vw,3.8rem);margin-bottom:.6rem}
+.claro h2 span{color:var(--ketchup-txt)}
+.lead{max-width:36rem;margin-bottom:2rem;opacity:.9}
+.filtros{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2rem}
+.filtros button{font:700 .95rem Figtree;padding:.6rem 1.2rem;border-radius:99px;border:2px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer;transition:background .15s,color .15s}
+.filtros button[aria-pressed=true]{background:var(--tinta);color:var(--creme)}
+.filtros button:active{transform:scale(.97)}
+.menu{list-style:none;padding:0;display:grid;gap:0 3rem}
+@media(min-width:760px){.menu{grid-template-columns:1fr 1fr}}
+.menu li{padding:1.3rem 0;border-bottom:2px dotted #2a1a1055}
+.menu li[hidden]{display:none}
+.menu .l1{display:flex;align-items:baseline;gap:.6rem}
+.menu h3{font-size:1.5rem}
+.menu .pt{flex:1;border-bottom:2px dotted #2a1a1066;transform:translateY(-4px)}
+.menu .preco{font:800 1.35rem 'Bricolage Grotesque';color:var(--ketchup-txt)}
+.menu p{margin-top:.3rem;font-size:.98rem}
+.tag{display:inline-block;margin-top:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--tinta);color:var(--creme);padding:.15rem .6rem;border-radius:99px}
+.tag.v{background:#2f5d28;color:#f2f7e8}
+/* como montamos */
+.passos{display:grid;gap:1.2rem;margin-top:2.2rem}
+@media(min-width:700px){.passos{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.passos{grid-template-columns:repeat(4,1fr)}}
+.passo{background:var(--carvao2);border-radius:var(--r);padding:1.5rem;border-top:6px solid var(--c)}
+.passo:nth-child(1){--c:#e0a458}.passo:nth-child(2){--c:#c8321e}.passo:nth-child(3){--c:#f0b429}.passo:nth-child(4){--c:#e8651a}
+.passo h3{font-size:1.5rem;margin-bottom:.5rem}
+.passo p{font-size:.97rem;color:#ecdcc0}
+.fato{margin-top:2.2rem;padding:1.4rem 1.6rem;border-left:6px solid var(--mostarda);background:#ffffff0d;border-radius:0 var(--r) var(--r) 0;max-width:46rem}
+/* depoimentos */
+.dep{display:grid;gap:1.4rem;margin-top:2rem}
+@media(min-width:800px){.dep{grid-template-columns:repeat(3,1fr)}}
+blockquote{padding:1.5rem;border:2px solid var(--tinta);border-radius:var(--r);background:var(--creme2)}
+blockquote p{font:500 1.15rem/1.4 'Bricolage Grotesque'}
+blockquote footer{margin-top:1rem;font-size:.9rem;font-weight:700}
+.nota{font-size:.82rem;margin-top:1.2rem;opacity:.8}
+/* visita */
+.visita .wrap{display:grid;gap:2rem}
+@media(min-width:760px){.visita .wrap{grid-template-columns:1fr 1fr}}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.2rem}
+dt{font-weight:700;color:var(--mostarda)}
+dd{margin:0}
+footer.rod{padding:2rem 0;border-top:1px solid #ffffff22;font-size:.9rem;color:#d9c7a6}
+footer.rod .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faixa div{animation:none;padding:0}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="#topo">Fumaça <b>&</b> Pão</a>
+<nav aria-label="Principal"><a href="#cardapio">Cardápio</a><a href="#como">Como montamos</a><a href="#visita">Visita</a><a class="cta-mini" href="#cardapio">Pedir</a></nav>
+</div></header>
+
+<main id="topo">
+<section class="hero" style="padding-bottom:clamp(3rem,7vw,5rem)"><div class="wrap">
+<div>
+<h1>Chapa quente.<br><em>Pão macio.</em><br>Zero pressa.</h1>
+<p>Blend moído de manhã, pão assado todo dia e uma chapa que não esfria. Hambúrguer feito do jeito que a gente gostaria de comer.</p>
+<a class="btn" href="#cardapio">Ver o cardápio</a><a class="btn sec" href="#como">Como montamos</a>
+<div class="selo"><span>Carne moída na hora</span><span>Pão do dia</span><span>Molhos da casa</span></div>
+</div>
+<svg viewBox="0 0 400 380" role="img" aria-label="Ilustração de um hambúrguer em camadas: pão com gergelim, alface, tomate, queijo derretido, carne e pão de baixo">
+<ellipse cx="200" cy="350" rx="150" ry="14" fill="#000" opacity=".35"/>
+<path d="M60 160 C60 50 340 50 340 160 Z" fill="#e0a458"/>
+<path d="M60 160 C60 120 120 80 200 76 C150 100 100 120 80 160Z" fill="#f2c27a" opacity=".6"/>
+<g fill="#fff0cf"><ellipse cx="140" cy="108" rx="9" ry="4.5" transform="rotate(-25 140 108)"/><ellipse cx="200" cy="90" rx="9" ry="4.5"/><ellipse cx="258" cy="106" rx="9" ry="4.5" transform="rotate(25 258 106)"/><ellipse cx="170" cy="130" rx="9" ry="4.5" transform="rotate(10 170 130)"/><ellipse cx="236" cy="132" rx="9" ry="4.5" transform="rotate(-12 236 132)"/><ellipse cx="108" cy="140" rx="8" ry="4" transform="rotate(-35 108 140)"/><ellipse cx="292" cy="140" rx="8" ry="4" transform="rotate(35 292 140)"/></g>
+<path d="M50 168 q15 18 32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 V176 H50Z" fill="#6aa84f"/>
+<rect x="64" y="176" width="272" height="24" rx="12" fill="#c8321e"/>
+<path d="M56 200 H344 L330 232 L300 214 L270 244 L240 214 L210 236 L180 214 L150 244 L120 214 L90 236 L70 222Z" fill="#f0b429"/>
+<rect x="48" y="226" width="304" height="48" rx="24" fill="#4a2a1a"/>
+<g fill="#2e180e"><rect x="90" y="240" width="22" height="5" rx="2.5"/><rect x="170" y="252" width="30" height="5" rx="2.5"/><rect x="250" y="238" width="26" height="5" rx="2.5"/></g>
+<path d="M62 282 H338 V300 C338 330 300 340 270 340 H130 C100 340 62 330 62 300Z" fill="#e0a458"/>
+</svg>
+</div></section>
+<div class="faixa" aria-hidden="true"><div>CHAPA QUENTE ✦ BLEND DA CASA ✦ PÃO DO DIA ✦ MOLHO FEITO AQUI ✦ SEM PRESSA ✦ CHAPA QUENTE ✦ BLEND DA CASA ✦ PÃO DO DIA ✦ MOLHO FEITO AQUI ✦ SEM PRESSA ✦</div></div>
+
+<section class="claro" id="cardapio"><div class="wrap">
+<h2>O <span>cardápio</span></h2>
+<p class="lead">Todos vêm com batata rústica e o molho da casa à parte. Escolha pelo humor.</p>
+<div class="filtros" role="group" aria-label="Filtrar por categoria">
+<button aria-pressed="true" data-f="todos">Todos</button><button aria-pressed="false" data-f="classico">Clássicos</button><button aria-pressed="false" data-f="especial">Especiais</button><button aria-pressed="false" data-f="vegetariano">Vegetarianos</button>
+</div>
+<ul class="menu" id="menu">
+<li data-c="classico"><div class="l1"><h3>Chapa Simples</h3><span class="pt"></span><span class="preco">R$ 24</span></div><p>Blend 150 g, queijo prato, picles, cebola na chapa e molho da casa no pão de leite.</p><span class="tag">Clássico</span></li>
+<li data-c="classico"><div class="l1"><h3>Duplo da Casa</h3><span class="pt"></span><span class="preco">R$ 32</span></div><p>Dois blends de 100 g, cheddar, alface, tomate e maionese defumada.</p><span class="tag">Clássico</span></li>
+<li data-c="classico"><div class="l1"><h3>Bacon &amp; Cheddar</h3><span class="pt"></span><span class="preco">R$ 34</span></div><p>Blend 150 g, cheddar cremoso, bacon crocante e cebola caramelizada.</p><span class="tag">Clássico</span></li>
+<li data-c="especial"><div class="l1"><h3>Fumaça Brava</h3><span class="pt"></span><span class="preco">R$ 39</span></div><p>Blend 180 g, queijo provolone, costela desfiada e barbecue de pimenta defumada.</p><span class="tag">Especial</span></li>
+<li data-c="especial"><div class="l1"><h3>Doce &amp; Salgado</h3><span class="pt"></span><span class="preco">R$ 37</span></div><p>Blend 150 g, queijo de cabra, geleia de pimenta e rúcula no pão brioche.</p><span class="tag">Especial</span></li>
+<li data-c="especial"><div class="l1"><h3>Ovo Mole</h3><span class="pt"></span><span class="preco">R$ 36</span></div><p>Blend 150 g, ovo de gema mole, queijo prato, maionese de alho assado e cebola crispy.</p><span class="tag">Especial</span></li>
+<li data-c="vegetariano"><div class="l1"><h3>Grão de Brasa</h3><span class="pt"></span><span class="preco">R$ 29</span></div><p>Hambúrguer de grão-de-bico e beterraba, queijo coalho, alface e molho de iogurte com ervas.</p><span class="tag v">Vegetariano</span></li>
+<li data-c="vegetariano"><div class="l1"><h3>Cogumelo Cremoso</h3><span class="pt"></span><span class="preco">R$ 33</span></div><p>Portobello na chapa, queijo provolone, tomate confit e maionese de manjericão.</p><span class="tag v">Vegetariano</span></li>
+</ul>
+<p class="nota">Preços e itens fictícios, apenas para este site de demonstração.</p>
+</div></section>
+
+<section id="como"><div class="wrap">
+<h2>Como <span style="color:var(--mostarda)">montamos</span></h2>
+<p class="lead" style="color:#ecdcc0">Hambúrguer bom é quatro decisões bem feitas, na ordem certa.</p>
+<div class="passos">
+<div class="passo"><h3>Pão</h3><p>Macio por dentro, firme por fora. Tostado na manteiga na chapa para não encharcar com o suco da carne.</p></div>
+<div class="passo"><h3>Blend</h3><p>Mistura de cortes com cerca de 20% de gordura, que é o que dá suculência. Moído grosso e amassado pouco: carne apertada fica seca.</p></div>
+<div class="passo"><h3>Queijo</h3><p>Entra no último minuto, com a carne ainda na chapa e uma tampa por cima, para derreter por inteiro.</p></div>
+<div class="passo"><h3>Molho</h3><p>Algo cremoso e algo ácido: a gordura pede o contraponto. Por isso o picles quase nunca falta.</p></div>
+</div>
+<div class="fato"><strong>Curiosidade.</strong> Sal só vai na carne na hora de ir para a chapa. Antes disso, ele puxa a água e deixa o blend mais firme e seco. Detalhe pequeno, diferença grande.</div>
+</div></section>
+
+<section class="claro"><div class="wrap">
+<h2>Quem <span>já provou</span></h2>
+<div class="dep">
+<blockquote><p>“A carne vem no ponto e o pão não desmonta na mão. Raridade.”</p><footer>Marina, cliente de sexta</footer></blockquote>
+<blockquote><p>“O Fumaça Brava é o tipo de hambúrguer que a gente lembra no dia seguinte.”</p><footer>Rafael, vizinho da rua</footer></blockquote>
+<blockquote><p>“Vegetariano de verdade, não um quebra-galho. O de cogumelo é ótimo.”</p><footer>Júlia, almoço de terça</footer></blockquote>
+</div>
+<p class="nota">Depoimentos fictícios, ilustrativos.</p>
+</div></section>
+
+<section class="visita" id="visita"><div class="wrap">
+<div><h2>Venha <span style="color:var(--mostarda)">sentar</span></h2><p class="lead" style="color:#ecdcc0">Balcão de frente para a chapa, mesas na calçada e cachorro bem-vindo.</p></div>
+<dl>
+<dt>Endereço</dt><dd>Rua das Brasas, 123 — Centro<br>(endereço fictício)</dd>
+<dt>Ter a qui</dt><dd>18h às 23h</dd>
+<dt>Sex e sáb</dt><dd>12h às 00h</dd>
+<dt>Domingo</dt><dd>12h às 22h</dd>
+<dt>Segunda</dt><dd>Fechado: a chapa descansa</dd>
+</dl>
+</div></section>
+</main>
+<footer class="rod"><div class="wrap"><span>© 2026 Fumaça &amp; Pão — marca e dados fictícios.</span><a href="#topo">Voltar ao topo ↑</a></div></footer>
+
+<script>
+(function(){
+var bs=document.querySelectorAll('.filtros button'),its=document.querySelectorAll('#menu li');
+bs.forEach(function(b){b.addEventListener('click',function(){
+bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+var f=b.dataset.f;its.forEach(function(li){li.hidden=!(f==='todos'||li.dataset.c===f)});
+})});
+})();
+</script>
+</body>
+</html>
